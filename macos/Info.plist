@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Posture Coach</string>
+	<key>CFBundleExecutable</key>
+	<string>PostureCoach</string>
+	<key>CFBundleIconFile</key>
+	<string>PostureCoach</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.codex.PostureCoach</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Posture Coach</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.1</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Posture Coach uses your camera to detect slouching and remind you to sit upright. Camera frames stay on this Mac and are never recorded.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>

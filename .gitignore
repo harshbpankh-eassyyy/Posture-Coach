@@ -1,0 +1,16 @@
+.DS_Store
+dist/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.app/
+*.dmg
+*.exe
+.env
+.env.*
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
